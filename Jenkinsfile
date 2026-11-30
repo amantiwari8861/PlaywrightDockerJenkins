@@ -47,6 +47,14 @@ pipeline {
                 '''
             }
         }
+       stage('Run testRigor') {
+            steps {
+                sh '''
+                    chmod +x testRigorCICD.sh
+                    ./testRigorCICD.sh
+                '''
+            }
+        }
     }
 
     post {
